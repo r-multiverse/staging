@@ -286,7 +286,7 @@
   },
   "geoarrow": {
     "success": [false],
-    "published": ["2026-11-16 19:29:38.190 UTC"],
+    "published": ["2026-11-28 14:37:14.867 UTC"],
     "version": ["0.4.3"],
     "remote_hash": ["9c305a06f6bd68f6f0d3565cb8971bcedb04a579"],
     "cran": ["0.4.4"],
@@ -322,7 +322,7 @@
   },
   "geotargets": {
     "success": [true],
-    "published": ["2026-10-29 14:09:30.239 UTC"],
+    "published": ["2026-11-28 13:53:49.207 UTC"],
     "version": ["0.3.1"],
     "remote_hash": ["719c095fac40cf13466ffbe147664f7d19a84352"]
   },
@@ -734,7 +734,7 @@
   },
   "retroglyph": {
     "success": [true],
-    "published": ["2026-11-16 20:59:38.638 UTC"],
+    "published": ["2026-11-28 14:36:25.214 UTC"],
     "version": ["0.0.9"],
     "remote_hash": ["aa3cf134c14dd7d9d7cd0c570881ed0c610904ff"]
   },
