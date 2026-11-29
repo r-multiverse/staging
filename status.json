@@ -218,7 +218,7 @@
   },
   "crew.cluster": {
     "success": [true],
-    "published": ["2026-10-30 17:05:37.473 UTC"],
+    "published": ["2026-11-29 14:00:38.507 UTC"],
     "version": ["0.4.0"],
     "remote_hash": ["355fedb93ab83745444cb2a5ec87457e0f230528"]
   },
@@ -321,11 +321,10 @@
     ]
   },
   "geotargets": {
-    "success": [false],
-    "published": ["2026-11-28 13:53:49.207 UTC"],
+    "success": [true],
+    "published": ["2026-11-29 09:31:22.818 UTC"],
     "version": ["0.3.1"],
-    "remote_hash": ["719c095fac40cf13466ffbe147664f7d19a84352"],
-    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/46149228096"]
+    "remote_hash": ["719c095fac40cf13466ffbe147664f7d19a84352"]
   },
   "ggmagnify": {
     "success": [false],
@@ -541,21 +540,21 @@
   },
   "multiverse.internals": {
     "success": [false],
-    "published": ["2026-10-30 17:07:40.145 UTC"],
+    "published": ["2026-11-29 13:59:04.976 UTC"],
     "version": ["1.1.10"],
     "remote_hash": ["0b6af6eb06221df195c2735dedf83052360a1bc9"],
     "r_cmd_check": [
       {
         "check": "ERROR",
-        "config": "linux-release-x86_64",
-        "r": "4.6.1",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/41093934077/job/124196350354"
+        "config": "macos-release-arm64",
+        "r": "4.6.2",
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46269622289/job/141368237563"
       },
       {
         "check": "ERROR",
         "config": "windows-release-x86_64",
-        "r": "4.6.1",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/41093934077/job/124196350188"
+        "r": "4.6.2",
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46269622289/job/141368237626"
       }
     ]
   },
@@ -579,7 +578,7 @@
   },
   "nanonext": {
     "success": [true],
-    "published": ["2026-10-30 16:52:13.585 UTC"],
+    "published": ["2026-11-29 13:59:01.187 UTC"],
     "version": ["1.10.4"],
     "remote_hash": ["0f5af50da7818d0c7827dc23e04f22e41c4c30b6"]
   },
