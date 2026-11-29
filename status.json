@@ -321,10 +321,11 @@
     ]
   },
   "geotargets": {
-    "success": [true],
+    "success": [false],
     "published": ["2026-11-28 13:53:49.207 UTC"],
     "version": ["0.3.1"],
-    "remote_hash": ["719c095fac40cf13466ffbe147664f7d19a84352"]
+    "remote_hash": ["719c095fac40cf13466ffbe147664f7d19a84352"],
+    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/46149228096"]
   },
   "ggmagnify": {
     "success": [false],
