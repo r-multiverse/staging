@@ -46,7 +46,7 @@
   },
   "audio.vadwebrtc": {
     "success": [false],
-    "published": ["2026-11-30 02:09:38.009 UTC"],
+    "published": ["2026-11-30 10:19:57.403 UTC"],
     "version": ["0.2"],
     "remote_hash": ["c3de76ddc738dbb4a80ac7ec67ac9da3cba093ba"],
     "r_cmd_check": [
@@ -54,13 +54,13 @@
         "check": "WARNING",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46336817864/job/141579891276"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46336817864/job/141777718152"
       },
       {
         "check": "WARNING",
         "config": "windows-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46336817864/job/141579891361"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46336817864/job/141777717737"
       }
     ]
   },
@@ -322,7 +322,7 @@
   },
   "geotargets": {
     "success": [true],
-    "published": ["2026-11-29 09:31:22.818 UTC"],
+    "published": ["2026-11-30 10:37:27.552 UTC"],
     "version": ["0.3.1"],
     "remote_hash": ["719c095fac40cf13466ffbe147664f7d19a84352"]
   },
@@ -698,7 +698,7 @@
   },
   "projpred": {
     "success": [true],
-    "published": ["2026-10-31 08:22:19.381 UTC"],
+    "published": ["2026-11-30 11:51:48.788 UTC"],
     "version": ["2.11.0"],
     "remote_hash": ["545b4668eb1e815971a2fb1da5932e9042f5a98d"]
   },
