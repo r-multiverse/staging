@@ -602,7 +602,7 @@
   },
   "polars0": {
     "success": [false],
-    "published": ["2026-12-05 09:47:17.147 UTC"],
+    "published": ["2026-12-06 09:32:32.230 UTC"],
     "version": ["1.0.0"],
     "remote_hash": ["8972f0106e87e1f02da005613855fe99628d66db"],
     "r_cmd_check": [
@@ -610,31 +610,25 @@
         "check": "ERROR",
         "config": "linux-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/145625996228"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/146025282614"
       },
       {
         "check": "ERROR",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/145625996173"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/146025282642"
       },
       {
         "check": "ERROR",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/145625996152"
-      },
-      {
-        "check": "ERROR",
-        "config": "macos-release-x86_64",
-        "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/145625996164"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/146025282577"
       },
       {
         "check": "ERROR",
         "config": "windows-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/145625996130"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286244835/job/146025282645"
       }
     ]
   },
@@ -772,7 +766,7 @@
   },
   "RmlxStats": {
     "success": [false],
-    "published": ["2026-12-05 10:48:29.007 UTC"],
+    "published": ["2026-12-06 10:27:49.451 UTC"],
     "version": ["0.4.1"],
     "remote_hash": ["b853f90b6f3adca80c10b83de4f3badabfda3946"],
     "r_cmd_check": [
@@ -780,7 +774,7 @@
         "check": "ERROR",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286266446/job/145626014425"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47286266446/job/146025297265"
       }
     ],
     "remotes": ["hughjonesd/Rmlx"]
@@ -886,7 +880,7 @@
   },
   "sedonadb": {
     "success": [false],
-    "published": ["2026-11-06 11:35:49.474 UTC"],
+    "published": ["2026-12-06 13:19:56.497 UTC"],
     "version": ["0.4.1.9000"],
     "remote_hash": ["751453f04cd6e09842adf3073b2b3dac7d1777bc"],
     "r_cmd_check": [
@@ -894,37 +888,37 @@
         "check": "WARNING",
         "config": "linux-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/42200374060/job/127842298756"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47646795909/job/146079048436"
       },
       {
         "check": "WARNING",
         "config": "linux-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/42200374060/job/127842298727"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47646795909/job/146079048437"
       },
       {
         "check": "WARNING",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/42200374060/job/127842298734"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47646795909/job/146079048478"
       },
       {
         "check": "WARNING",
         "config": "macos-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/42200374060/job/127842298671"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47646795909/job/146079048480"
       },
       {
         "check": "WARNING",
         "config": "windows-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/42200374060/job/127842298731"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47646795909/job/146079048498"
       },
       {
         "check": "WARNING",
         "config": "windows-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/42200374060/job/127842298694"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/47646795909/job/146079048463"
       }
     ],
     "dependencies": {
@@ -953,7 +947,7 @@
   },
   "string2path": {
     "success": [true],
-    "published": ["2026-12-05 15:08:20.091 UTC"],
+    "published": ["2026-12-06 09:18:46.763 UTC"],
     "version": ["0.3.1"],
     "remote_hash": ["9f56fe2469b30a4dcf58c3a9c9b031bd38e80726"]
   },
@@ -1048,7 +1042,7 @@
   },
   "tidyterra": {
     "success": [true],
-    "published": ["2026-11-06 21:56:18.029 UTC"],
+    "published": ["2026-12-06 14:37:20.565 UTC"],
     "version": ["1.3.1"],
     "remote_hash": ["874c882477968dc5fb7af55c543f2c49d7ddaf04"]
   },
@@ -1066,7 +1060,7 @@
   },
   "unigd": {
     "success": [true],
-    "published": ["2026-11-06 13:21:02.750 UTC"],
+    "published": ["2026-12-06 13:51:09.815 UTC"],
     "version": ["0.2.0"],
     "remote_hash": ["6312ba12b1c3aa2d85e13673de810b3741a20b54"]
   },
