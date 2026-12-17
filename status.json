@@ -1004,11 +1004,10 @@
     "remote_hash": ["020909b152e81f5891242672a3c2ef42312cfc2b"]
   },
   "targets": {
-    "success": [false],
-    "published": ["2026-12-16 18:32:39.078 UTC"],
+    "success": [true],
+    "published": ["2026-12-16 19:18:14.631 UTC"],
     "version": ["1.12.0"],
-    "remote_hash": ["e65b01c27bc38f45760e7bb52ef021f1656b9846"],
-    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/49873017011"]
+    "remote_hash": ["e65b01c27bc38f45760e7bb52ef021f1656b9846"]
   },
   "targetsketch": {
     "success": [true],
