@@ -170,7 +170,7 @@
   },
   "californiaalw": {
     "success": [true],
-    "published": ["2026-11-19 11:59:03.624 UTC"],
+    "published": ["2026-12-19 09:12:41.214 UTC"],
     "version": ["0.1.0"],
     "remote_hash": ["34529f9aa4641e3dae7acc1e27281526e5b0907a"]
   },
@@ -417,7 +417,7 @@
   },
   "glaredb": {
     "success": [false],
-    "published": ["2026-12-18 07:12:46.433 UTC"],
+    "published": ["2026-12-19 07:00:17.842 UTC"],
     "version": ["0.0.5"],
     "remote_hash": ["ff810e8c5a1b7050d84b375b9ef33210102213f0"],
     "r_cmd_check": [
@@ -425,16 +425,15 @@
         "check": "WARNING",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/50054941524/job/154963637422"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/50054941524/job/155684339862"
       },
       {
         "check": "WARNING",
         "config": "macos-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/50054941524/job/154963638010"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/50054941524/job/155684339112"
       }
-    ],
-    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/50054941524"]
+    ]
   },
   "healthyr": {
     "success": [false],
@@ -787,7 +786,7 @@
   },
   "rJavaEnv": {
     "success": [false],
-    "published": ["2026-11-20 03:01:14.668 UTC"],
+    "published": ["2026-12-19 11:38:54.015 UTC"],
     "version": ["0.4.0"],
     "remote_hash": ["c2c19b1138605e70e7f2bb007b3e0c01897ef466"],
     "r_cmd_check": [
@@ -795,7 +794,7 @@
         "check": "ERROR",
         "config": "windows-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/44544132731/job/135633080242"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/50481620589/job/155765750264"
       }
     ]
   },
@@ -1151,7 +1150,7 @@
   },
   "webchem": {
     "success": [true],
-    "published": ["2026-12-14 18:43:12.673 UTC"],
+    "published": ["2026-12-19 12:17:26.079 UTC"],
     "version": ["2.0.0"],
     "remote_hash": ["8aad05ea57c3e928ee3f1aa363e7660009fb9cb4"]
   },
