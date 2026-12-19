@@ -433,7 +433,8 @@
         "r": "4.6.2",
         "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/50054941524/job/154963638010"
       }
-    ]
+    ],
+    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/50054941524"]
   },
   "healthyr": {
     "success": [false],
