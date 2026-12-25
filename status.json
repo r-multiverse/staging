@@ -1265,7 +1265,7 @@
   },
   "zstdlite": {
     "success": [false],
-    "published": ["2026-11-25 13:38:10.122 UTC"],
+    "published": ["2026-12-25 08:00:30.868 UTC"],
     "version": ["0.2.6"],
     "remote_hash": ["585458ccbe36eaa179d8b30f04f1e3a91dc6b993"],
     "r_cmd_check": [
@@ -1273,7 +1273,7 @@
         "check": "ERROR",
         "config": "source",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/45147820321/job/139243273261"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972/job/159984732641"
       }
     ]
   }
