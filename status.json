@@ -1275,6 +1275,7 @@
         "r": "4.6.2",
         "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972/job/159984732641"
       }
-    ]
+    ],
+    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972"]
   }
 }
