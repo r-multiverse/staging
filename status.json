@@ -58,7 +58,7 @@
   },
   "audio.vadwebrtc": {
     "success": [false],
-    "published": ["2026-12-18 07:00:21.638 UTC"],
+    "published": ["2026-12-26 13:26:36.369 UTC"],
     "version": ["0.2"],
     "remote_hash": ["c3de76ddc738dbb4a80ac7ec67ac9da3cba093ba"],
     "r_cmd_check": [
@@ -66,13 +66,13 @@
         "check": "WARNING",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/49689687435/job/154963532305"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51951492852/job/160625473107"
       },
       {
         "check": "WARNING",
         "config": "windows-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/49689687435/job/154963533257"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51951492852/job/160625473036"
       }
     ]
   },
@@ -320,7 +320,7 @@
   },
   "doctest": {
     "success": [true],
-    "published": ["2026-11-26 13:43:12.726 UTC"],
+    "published": ["2026-12-26 11:13:39.832 UTC"],
     "version": ["0.4.1"],
     "remote_hash": ["7c66bdbe6352d8339cf977f3a3d40d7c0af9a475"]
   },
@@ -1265,7 +1265,7 @@
   },
   "zstdlite": {
     "success": [false],
-    "published": ["2026-12-25 08:00:30.868 UTC"],
+    "published": ["2026-12-26 07:38:19.214 UTC"],
     "version": ["0.2.6"],
     "remote_hash": ["585458ccbe36eaa179d8b30f04f1e3a91dc6b993"],
     "r_cmd_check": [
@@ -1273,9 +1273,8 @@
         "check": "ERROR",
         "config": "source",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972/job/159984732641"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972/job/160512750543"
       }
-    ],
-    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972"]
+    ]
   }
 }
