@@ -58,7 +58,7 @@
   },
   "audio.vadwebrtc": {
     "success": [false],
-    "published": ["2026-12-26 13:26:36.369 UTC"],
+    "published": ["2026-12-27 07:40:08.990 UTC"],
     "version": ["0.2"],
     "remote_hash": ["c3de76ddc738dbb4a80ac7ec67ac9da3cba093ba"],
     "r_cmd_check": [
@@ -66,13 +66,13 @@
         "check": "WARNING",
         "config": "macos-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51951492852/job/160625473107"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51951492852/job/161020907102"
       },
       {
         "check": "WARNING",
         "config": "windows-release-arm64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51951492852/job/160625473036"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51951492852/job/161020907064"
       }
     ]
   },
@@ -1265,7 +1265,7 @@
   },
   "zstdlite": {
     "success": [false],
-    "published": ["2026-12-26 07:38:19.214 UTC"],
+    "published": ["2026-12-27 07:36:23.601 UTC"],
     "version": ["0.2.6"],
     "remote_hash": ["585458ccbe36eaa179d8b30f04f1e3a91dc6b993"],
     "r_cmd_check": [
@@ -1273,7 +1273,7 @@
         "check": "ERROR",
         "config": "source",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972/job/160512750543"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/51751269972/job/161020338456"
       }
     ]
   }
