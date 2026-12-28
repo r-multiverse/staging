@@ -287,10 +287,11 @@
     ]
   },
   "deeptimedata": {
-    "success": [true],
-    "published": ["2026-11-03 09:26:15.543 UTC"],
+    "success": [false],
+    "published": ["2026-12-28 02:49:47.595 UTC"],
     "version": ["1.0.0"],
-    "remote_hash": ["7f1d9e301bac0d580f93c168328ef2aaad490aca"]
+    "remote_hash": ["7f1d9e301bac0d580f93c168328ef2aaad490aca"],
+    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/52212274993"]
   },
   "demographr": {
     "success": [false],
@@ -354,7 +355,7 @@
   },
   "geographr": {
     "success": [false],
-    "published": ["2026-11-03 13:43:18.233 UTC"],
+    "published": ["2026-12-28 02:51:26.408 UTC"],
     "version": ["1.0.1"],
     "remote_hash": ["ed416a6735f7c4d8da0b866260369e84c27319a2"],
     "r_cmd_check": [
@@ -376,7 +377,8 @@
         "r": "4.6.2",
         "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/41642977927/job/125943885489"
       }
-    ]
+    ],
+    "synchronization": ["https://github.com/r-universe/r-multiverse-staging/actions/runs/52212463870"]
   },
   "geotargets": {
     "success": [true],
