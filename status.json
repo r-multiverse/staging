@@ -250,7 +250,7 @@
   },
   "crew.cluster": {
     "success": [true],
-    "published": ["2026-11-29 14:00:38.507 UTC"],
+    "published": ["2026-12-29 13:24:15.704 UTC"],
     "version": ["0.4.0"],
     "remote_hash": ["355fedb93ab83745444cb2a5ec87457e0f230528"]
   },
@@ -624,21 +624,15 @@
   },
   "multiverse.internals": {
     "success": [false],
-    "published": ["2026-11-29 13:59:04.976 UTC"],
+    "published": ["2026-12-29 13:24:06.253 UTC"],
     "version": ["1.1.10"],
     "remote_hash": ["0b6af6eb06221df195c2735dedf83052360a1bc9"],
     "r_cmd_check": [
       {
         "check": "ERROR",
-        "config": "macos-release-arm64",
-        "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46269622289/job/141368237563"
-      },
-      {
-        "check": "ERROR",
         "config": "windows-release-x86_64",
         "r": "4.6.2",
-        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/46269622289/job/141368237626"
+        "url": "https://github.com/r-universe/r-multiverse-staging/actions/runs/52528909150/job/162519129981"
       }
     ]
   },
@@ -662,7 +656,7 @@
   },
   "nanonext": {
     "success": [true],
-    "published": ["2026-11-29 13:59:01.187 UTC"],
+    "published": ["2026-12-29 13:27:02.795 UTC"],
     "version": ["1.10.4"],
     "remote_hash": ["0f5af50da7818d0c7827dc23e04f22e41c4c30b6"]
   },
